@@ -7,8 +7,23 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		358FFE4E2EA90A6C00D2385F /* LNPopupController.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 358FFE4D2EA90A6C00D2385F /* LNPopupController.xcframework */; };
+		358FFE552EA9170C00D2385F /* LNPopupController.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 358FFE4D2EA90A6C00D2385F /* LNPopupController.xcframework */; };
+		358FFE562EA9170C00D2385F /* LNPopupController.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 358FFE4D2EA90A6C00D2385F /* LNPopupController.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		358FFE572EA9170C00D2385F /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				358FFE562EA9170C00D2385F /* LNPopupController.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		358FFE1A2EA905F000D2385F /* LNPopupControllerDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LNPopupControllerDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -41,7 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				358FFE4E2EA90A6C00D2385F /* LNPopupController.xcframework in Frameworks */,
+				358FFE552EA9170C00D2385F /* LNPopupController.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,6 +98,7 @@
 				358FFE162EA905F000D2385F /* Sources */,
 				358FFE172EA905F000D2385F /* Frameworks */,
 				358FFE182EA905F000D2385F /* Resources */,
+				358FFE572EA9170C00D2385F /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
