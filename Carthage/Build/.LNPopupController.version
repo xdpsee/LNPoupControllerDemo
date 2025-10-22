@@ -1,0 +1,28 @@
+{
+  "Mac" : [
+
+  ],
+  "iOS" : [
+    {
+      "identifier" : "ios-arm64",
+      "swiftToolchainVersion" : "6.2 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)",
+      "name" : "LNPopupController",
+      "hash" : "64f564cc63c98ca6c7956495a11901ad4531eb9af0d38631373f48fef55f4cb9",
+      "container" : "LNPopupController.xcframework"
+    },
+    {
+      "identifier" : "ios-arm64_x86_64-simulator",
+      "swiftToolchainVersion" : "6.2 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)",
+      "name" : "LNPopupController",
+      "hash" : "5d620fd8253e1239089863f2a2ef0a867691e0ab5db8ffe979dfdfcc706ac8ea",
+      "container" : "LNPopupController.xcframework"
+    }
+  ],
+  "watchOS" : [
+
+  ],
+  "tvOS" : [
+
+  ],
+  "commitish" : "4.3.0"
+}
